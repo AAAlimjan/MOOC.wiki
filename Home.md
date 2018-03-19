@@ -1,4 +1,4 @@
-Welcome to the Book-Reviews wiki!
+crash course
 * 1
 * 2
 * 3
