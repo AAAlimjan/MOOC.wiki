@@ -14,17 +14,13 @@ https://octodex.github.com/
 [How to become a GOOD Theoretical Physicist](http://www.staff.science.uu.nl/~gadda001/goodtheorist/index.html)
 [MIT OCW](https://ocw.mit.edu/index.htm)||[Digital Library of Mathematical Functions](https://dlmf.nist.gov/)||[XCircuit](http://opencircuitdesign.com/xcircuit/)||[Quantum Physics,Depth Psychology,and Beyond](http://www.integralscience.org/psyche-physis.html#fn3)||[David Tong: Lectures on Theoretical Physics](http://www.damtp.cam.ac.uk/user/tong/teaching.html)||||[Cosmology](http://abyss.uoregon.edu/~js/cosmo/index.html)
 
-[edX](https://www.edx.org/)||（[edX 课程搜索](https://www.class-central.com/)||
-[Acoustics and Vibration Animations](https://www.acs.psu.edu/drussell/Demos/waves-intro/waves-intro.html)
-||[Yale Open Courses](https://oyc.yale.edu/courses)
-[网易公开课](https://open.163.com/)||[公开课目录](http://v.qq.com/zt2011/open/index.htm)||[B站](https://www.bilibili.com/)
-[万门大学](https://www.wanmen.org/)||[SOS Math](http://www.sosmath.com/index.html)||[Calculus at Peen](https://www.math.upenn.edu/undergraduate/calculus-homepages/calculus/mathematics-104)||[Open University](https://www.open.edu/openlearn/)||[Quantum Gravity](http://www.damtp.cam.ac.uk/research/gr/public/qg_home.html)||[Dnatube: Sciencific videos](https://www.dnatube.com/)
+||[Quantum Gravity](http://www.damtp.cam.ac.uk/research/gr/public/qg_home.html)||[Dnatube: Sciencific videos](https://www.dnatube.com/)
 
 [Skills and Strategies for Effective Learning](https://www.asa3.org/ASA/education/learn/study-skills.htm#i)
 
 - BigQuestions
 
-[Closer2Truth](https://www.closertotruth.com/)||[Edge](https://www.edge.org/)||[On being](https://onbeing.org/)||[On Truth & Reality](https://www.spaceandmotion.com/)||[BigQuestionsOnline](https://www.bigquestionsonline.com/)||[Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/)||[The Information Philosopher](http://www.informationphilosopher.com/)
+[Closer2Truth](https://www.closertotruth.com/)||[Edge](https://www.edge.org/)||[On being](https://onbeing.org/)||[On Truth & Reality](https://www.spaceandmotion.com/)||[BigQuestionsOnline](https://www.bigquestionsonline.com/)||[The Information Philosopher](http://www.informationphilosopher.com/)
 
 [QM made relatively simple by Hans Bethe](http://bethe.cornell.edu/index.html)
 
