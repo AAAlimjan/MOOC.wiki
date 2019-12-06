@@ -9,6 +9,8 @@
 
 [Yale Open Courses](https://oyc.yale.edu/courses)
 
+[Stanford Lagunita](https://lagunita.stanford.edu/)
+
 [网易公开课](https://open.163.com/)
 
 [公开课目录](http://v.qq.com/zt2011/open/index.htm)
