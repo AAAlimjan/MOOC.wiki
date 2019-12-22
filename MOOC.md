@@ -1,24 +1,30 @@
+* [The Crash Course Catalog](https://thecrashcourse.com/)   
 
-[中国大学慕课](https://www.icourse163.org)
+* :heavy_minus_sign: [the transcripts](https://nerdfighteria.info/c/crashcourse/)
 
-[学堂在线](https://next.xuetangx.com/)
+- [ ] Physics (https://www.bilibili.com/video/av38506067)
+:arrow_forward:[Progress](https://github.com/AAAlimjan/stuff2019/issues/8)
 
-[edX](https://www.edx.org/)
+- [x] Sociology(https://www.bilibili.com/video/av8965753)
+:arrow_forward:[Progress](https://github.com/AAAlimjan/STUFF-ON-2018/issues/5)
 
-[edX 课程搜索](https://www.class-central.com/)
+- [x] Philosophy(https://www.bilibili.com/video/av3615444) :arrow_forward:[Progress]
 
-[Yale Open Courses](https://oyc.yale.edu/courses)
+- [x] Psychology(https://www.bilibili.com/video/av2169964) :arrow_forward:[Progress]
 
-[Stanford Lagunita](https://lagunita.stanford.edu/)
+- [x] Big History(https://www.bilibili.com/video/av1876947) :arrow_forward:[Progress]
 
-[网易公开课](https://open.163.com/)
+- [ ] Engineering (https://space.bilibili.com/1335693/channel/detail?cid=44201)
+:arrow_forward:[Progress]
 
-[公开课目录](http://v.qq.com/zt2011/open/index.htm)
+- [ ] Media Literacy (https://www.bilibili.com/video/av32177692) :arrow_forward:[Progress]
 
-[B站](https://www.bilibili.com/)
+- [ ] Biology (https://www.bilibili.com/video/av2169964) :arrow_forward:[Progress]
 
-[万门大学](https://www.wanmen.org/)
+- [ ] Anatomy(https://www.bilibili.com/video/av2491921) :arrow_forward:[Progress]
 
-catalog: https://www.classcentral.com/ 
+- [ ] Study Skills (https://www.bilibili.com/video/av13816246) :arrow_forward:[Progress]
 
-[Open University](https://www.open.edu/openlearn/)
+- [ ] Economics (https://www.bilibili.com/video/av2514107) :arrow_forward:[Progress]
+
+- [ ] Intellectual Property(https://www.bilibili.com/video/av1821772) :arrow_forward:[Progress]
